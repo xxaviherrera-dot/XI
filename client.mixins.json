@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "vamp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "OnPressMixin",
+    "OnTickMixin",
+    "OnRenderHudMixin",
+    "DontRenderBackgroundMixin",
+    "GameRendererFadeMenuBlurMixin",
+    "MinecraftClientInvokerMixin",
+    "HidePotionHudMixin",
+    "WorldRenderMixin",
+    "HeldItemRendererGlassMixin",
+    "PlayerEntityRendererGlassBodyMixin",
+    "LivingEntityRendererGlassBodyMixin",
+    "SwingSpeedMixin",
+    "TimeChangerMixin",
+    "AttackTrackerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "vamp-refmap.json"
+}
